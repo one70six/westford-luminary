@@ -1,0 +1,53 @@
+{
+ "version": "f65e3a16e7df",
+ "files": {
+  "Xenova/owlv2-base-patch16-ensemble/config.json": {
+   "bytes": 416,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/preprocessor_config.json": {
+   "bytes": 425,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/tokenizer.json": {
+   "bytes": 2224254,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/tokenizer_config.json": {
+   "bytes": 960,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/special_tokens_map.json": {
+   "bytes": 576,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/onnx/model_quantized.onnx": {
+   "bytes": 155312750,
+   "parts": 5
+  },
+  "Xenova/slimsam-77-uniform/config.json": {
+   "bytes": 379,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/preprocessor_config.json": {
+   "bytes": 466,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/onnx/vision_encoder_quantized.onnx": {
+   "bytes": 8882165,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/onnx/prompt_encoder_mask_decoder_quantized.onnx": {
+   "bytes": 4903810,
+   "parts": 0
+  },
+  "ort/ort-wasm-simd-threaded.asyncify.mjs": {
+   "bytes": 53057,
+   "parts": 0
+  },
+  "ort/ort-wasm-simd-threaded.asyncify.wasm": {
+   "bytes": 26861777,
+   "parts": 0
+  }
+ }
+}
