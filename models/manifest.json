@@ -1,0 +1,117 @@
+{
+ "version": "0b0e94e44b2f",
+ "files": {
+  "Xenova/owlv2-base-patch16-ensemble/config.json": {
+   "bytes": 416,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/preprocessor_config.json": {
+   "bytes": 425,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/tokenizer.json": {
+   "bytes": 2224254,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/tokenizer_config.json": {
+   "bytes": 960,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/special_tokens_map.json": {
+   "bytes": 576,
+   "parts": 0
+  },
+  "Xenova/owlv2-base-patch16-ensemble/onnx/model_quantized.onnx": {
+   "bytes": 155312750,
+   "parts": 5
+  },
+  "Xenova/slimsam-77-uniform/config.json": {
+   "bytes": 379,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/preprocessor_config.json": {
+   "bytes": 466,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/onnx/vision_encoder_quantized.onnx": {
+   "bytes": 8882165,
+   "parts": 0
+  },
+  "Xenova/slimsam-77-uniform/onnx/prompt_encoder_mask_decoder_quantized.onnx": {
+   "bytes": 4903810,
+   "parts": 0
+  },
+  "Xenova/whisper-base/config.json": {
+   "bytes": 2248,
+   "parts": 0
+  },
+  "Xenova/whisper-base/generation_config.json": {
+   "bytes": 3776,
+   "parts": 0
+  },
+  "Xenova/whisper-base/preprocessor_config.json": {
+   "bytes": 339,
+   "parts": 0
+  },
+  "Xenova/whisper-base/tokenizer.json": {
+   "bytes": 2480466,
+   "parts": 0
+  },
+  "Xenova/whisper-base/tokenizer_config.json": {
+   "bytes": 282683,
+   "parts": 0
+  },
+  "Xenova/whisper-base/onnx/encoder_model_quantized.onnx": {
+   "bytes": 23200850,
+   "parts": 0
+  },
+  "Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx": {
+   "bytes": 53707539,
+   "parts": 2
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/config.json": {
+   "bytes": 846,
+   "parts": 0
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/generation_config.json": {
+   "bytes": 132,
+   "parts": 0
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/tokenizer.json": {
+   "bytes": 2104556,
+   "parts": 0
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/tokenizer_config.json": {
+   "bytes": 3764,
+   "parts": 0
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/special_tokens_map.json": {
+   "bytes": 655,
+   "parts": 0
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct/onnx/model_q4.onnx": {
+   "bytes": 387943246,
+   "parts": 12
+  },
+  "onnx-community/dfine_s_coco-ONNX/config.json": {
+   "bytes": 6656,
+   "parts": 0
+  },
+  "onnx-community/dfine_s_coco-ONNX/preprocessor_config.json": {
+   "bytes": 444,
+   "parts": 0
+  },
+  "onnx-community/dfine_s_coco-ONNX/onnx/model.onnx": {
+   "bytes": 41535197,
+   "parts": 2
+  },
+  "ort/ort-wasm-simd-threaded.asyncify.mjs": {
+   "bytes": 53057,
+   "parts": 0
+  },
+  "ort/ort-wasm-simd-threaded.asyncify.wasm": {
+   "bytes": 26861777,
+   "parts": 0
+  }
+ }
+}
